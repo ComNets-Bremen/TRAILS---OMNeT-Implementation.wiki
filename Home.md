@@ -33,13 +33,30 @@ The configuration parameters of the TRAILS generator are described in _operation
 	* resolution: Set a new resolution in meters for the coordinates of the traces.
 	
 - TrailsParameters: Object with parameters to generate TRAILS graphs.
-	* SR: Spatial range (meters) used to form POIs.
+	* SR: Spatial range in meters used to form POIs.
 	* TR: Temporal range, the minimum time for a valid POI.
 	* MinU: Distance threshold to detect broken links.
 	
-- PlotParameters: Object with parameters to represent traces and TRAILS graphs graphically by using the MatPlotLib library. [11]
-	 * POISize: Size of the figure (dots) representing POIs in meters.
-	 * arrowSize: Size of the arrows (dots) used to describe the direction of links.
-	 * lineWith: Width of the line (dots) representing a link or a trace.
+- PlotParameters: Object with parameters to represent traces and TRAILS graphs graphically by using the MatPlotLib library.
+	 * POISize: Size of the figure in dots representing POIs in meters.
+	 * arrowSize: Size of the arrows in dots used to describe the direction of links.
+	 * lineWith: Width of the line in dots representing a link or a trace.
 	 * dpi: Plot resolution in dots per inch.
 	 * fSize: Plot Size (width,length) in inches.
+
+# TRAILS simulator
+
+The TRAILS simulator was developed in the C++ 11 standard. The simulator is implemented as an extension of the mobility packet of the [INET](https://inet.omnetpp.org/) framework, and it is executed under [Omnet++](https://omnetpp.org). The TRAILS simulator inherits the LineSegmentsMobilityBase class of the INET framework to simulate movement.
+
+The TRAILS simulator is composed of two modules. The first module, called Coordinator, loads a TRAILS graph, and it gives instructions to each simulated user depending on the user's state. The second module, called User, simulates a user that starts at a random POI, and then it follows the instructions received from the module Coordinator. The modules are inside the INET framework in $INET_PATH/src/inet/mobility/trails$.
+
+## Configuration parameters
+
+The following parameters are used to configure the TRAILS simulator. The configuration parameters are defined in the Coordinator module (coordinator.ned).
+
+- enable: if this parameter is true, it enables the coordinator module.
+- trailsFolder: Input folder where POIs.csv and Links.csv are saved.
+- includeUnrealistic: if this parameter is true, it includes unrealistic links in the TRAILS graph.
+
+
+
