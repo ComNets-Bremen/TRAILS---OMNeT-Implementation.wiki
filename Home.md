@@ -58,5 +58,7 @@ The following parameters are used to configure the TRAILS simulator. The configu
 - trailsFolder: Input folder where POIs.csv and Links.csv are saved.
 - includeUnrealistic: if this parameter is true, it includes unrealistic links in the TRAILS graph.
 
+## Analyze results
 
+To record user's contacts from TRAILS simulations the tool [MobilityModelCheck (https://github.com/ComNets-Bremen/MobilityModelCheck) in combination with the TRAILS simulator in OMNet++, and to perform statistical analysis of results you can use the python scripts in the directory "analyzeResults".
 
