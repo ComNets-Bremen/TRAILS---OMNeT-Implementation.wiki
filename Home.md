@@ -60,5 +60,5 @@ The following parameters are used to configure the TRAILS simulator. The configu
 
 ## Analyze results
 
-To record user's contacts from TRAILS simulations the tool [MobilityModelCheck] (https://github.com/ComNets-Bremen/MobilityModelCheck) in combination with the TRAILS simulator in OMNet++, and to perform statistical analysis of results you can use the python scripts in the directory "analyzeResults".
+To record user's contacts from TRAILS simulations the tool [MobilityModelCheck](https://github.com/ComNets-Bremen/MobilityModelCheck) in combination with the TRAILS simulator in OMNet++, and to perform statistical analysis of results you can use the python scripts in the directory "analyzeResults".
 
