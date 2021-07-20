@@ -1,3 +1,5 @@
+TRAILS is a mobility model that mimics the spatial dependency, geographic restrictions, and temporal dependency from real scenarios. Additionally, with TRAILS, it is possible to scale the number of mobile users and simulation time.
+
 We implemented the TRAILS mobility model in two phases. The first phase is the TRAILS generator, a python program that exports a TRAILS mobility graph as two CSV tables (one for POIs and one for links). The second phase consists of a mobility simulator implemented in Omnet++. The simulator loads a TRAILS graph and simulates the mobility model.
 
 TRAILS graphs are composed of two CSV files. The first file describes the parameters of POIs (POIs.csv). The second file portrays the parameters of every link (Links.csv).
